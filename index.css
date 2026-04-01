@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: gainsboro;
+}
+img{
+    width: 30%;
+}
+div{
+    background-color: white;
+    margin: 10px;
+    border-radius: 20px;
+    padding: 20px;
+}
+section{
+    display: grid;
+    grid-template-columns: repeat(3, 5fr);
+    gap: 20px;
+}
+button{
+    
+    padding:10px;
+    border-radius:10px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+     width: 50%;
+     cursor: pointer;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+p{
+    font-family: cursive;
+    font-size: 18px;
+}
+h1{
+    text-align: center;
+    font-family: sans-serif;
+}
+button:hover{
+    background-color: gainsboro;
+    transition-delay:0.1S ;
+    color: black;
+    
+}
+.gap{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.flex{
+    display: flex;
+    gap: 50px;
+}
+h3{
+    font-weight: 100;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    width: 20%;
+    border-radius: 20px;
+    text-align: center;
+
+   
+}
+h3:hover{
+    background-color: transparent;
+    color: black;
+    transition-delay: 0.1s;
+}
+@media (width <= 900px){
+    section{ display:grid;
+    grid-template-columns: repeat(1, 10fr );
+    }
+}
